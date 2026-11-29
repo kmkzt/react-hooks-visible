@@ -1,3 +1,8 @@
+> [!WARNING]
+> **This repository is no longer maintained and has been archived (2026-11).**
+> The published npm package(s) remain available, but no further updates, bug fixes or security patches will be made.
+> Feel free to fork it. / このリポジトリはメンテナンスを終了し、アーカイブしました。npm パッケージはそのまま使えますが、今後の更新はありません。
+
 # react-hooks-visible
 
 [![npm version](https://badge.fury.io/js/react-hooks-visible.svg)](https://badge.fury.io/js/react-hooks-visible.svg) ![npm](https://img.shields.io/npm/dt/react-hooks-visible.svg)
